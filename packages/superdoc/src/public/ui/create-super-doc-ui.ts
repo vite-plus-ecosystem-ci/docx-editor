@@ -1910,12 +1910,10 @@ export function createSuperDocUI(options: SuperDocUIOptions): SuperDocUI {
         isPlainObject(point) &&
         point.blockId === blockId &&
         storyLocatorSignature(point.story ?? snapshot.story) === storyLocatorSignature(seed.target?.story);
-      if (
-        !(
-          (matches(snapshot.anchor, first) && matches(snapshot.focus, last)) ||
-          (matches(snapshot.focus, first) && matches(snapshot.anchor, last))
-        )
-      )
+      if (!(
+        (matches(snapshot.anchor, first) && matches(snapshot.focus, last)) ||
+        (matches(snapshot.focus, first) && matches(snapshot.anchor, last))
+      ))
         return false;
     }
     wholeTableParagraphSeed = {

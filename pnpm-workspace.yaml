@@ -237,6 +237,9 @@ minimumReleaseAgeExclude:
 # range to an older release instead.
 trustPolicy: no-downgrade
 trustPolicyExclude:
+  # ecosystem-ci smoke test: preview builds have no provenance
+  - vite-plus
+  - '@voidzero-dev/*'
   # Through sass. 4.0.0 and 4.0.1 carried provenance; the maintainer
   # published 4.0.2 and 4.0.3 without it.
   - chokidar@4.0.3

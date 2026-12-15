@@ -50,8 +50,8 @@ function mount(initial = cellSelection(), pageLimit = 1) {
   let mounted: object = {};
   const lifetime = new AbortController();
   const mutate = vi.fn((_input: unknown, _options?: unknown) => Promise.resolve({ success: true }));
-  const indentRange = vi.fn(
-    (_input: unknown, _options?: unknown): Promise<unknown> => Promise.resolve({ success: true }),
+  const indentRange = vi.fn((_input: unknown, _options?: unknown): Promise<unknown> =>
+    Promise.resolve({ success: true }),
   );
   const paragraphs = new Map([
     [

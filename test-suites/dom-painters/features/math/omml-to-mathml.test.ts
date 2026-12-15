@@ -2,7 +2,10 @@ import '../../setup-dom.ts';
 import { describe, it, expect } from 'bun:test';
 const createTestDocument = (): Document => document.implementation.createHTMLDocument('painter-test');
 
-import { convertOmmlToMathml, MATHML_NS } from '../../../../packages/layout-engine/painters/dom/src/features/math/omml-to-mathml.js';
+import {
+  convertOmmlToMathml,
+  MATHML_NS,
+} from '../../../../packages/layout-engine/painters/dom/src/features/math/omml-to-mathml.js';
 import { tokenizeMathText } from '../../../../packages/layout-engine/painters/dom/src/features/math/converters/math-run.js';
 
 const doc = createTestDocument();

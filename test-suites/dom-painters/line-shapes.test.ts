@@ -81,7 +81,9 @@ describe('line shapes', () => {
     const shape = paintShape(input);
 
     expect(shape.querySelectorAll('svg line')).toHaveLength(1);
-    expect(describeElement(shape)).toBe(await Bun.file(new URL(`${RECORDINGS}/line-${name}.txt`, import.meta.url)).text());
+    expect(describeElement(shape)).toBe(
+      await Bun.file(new URL(`${RECORDINGS}/line-${name}.txt`, import.meta.url)).text(),
+    );
   });
 });
 

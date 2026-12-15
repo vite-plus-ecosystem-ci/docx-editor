@@ -216,9 +216,7 @@ onBeforeUnmount(() => {
                 :model-value="snapshot.selectedIds.includes(item.id)"
                 @update:model-value="selectWatermark(item.id, $event)"
               />
-              <span
-                >{{ item.label }}<small>{{ item.locations }}</small></span
-              >
+              <span>{{ item.label }}<small>{{ item.locations }}</small></span>
             </label>
           </div>
           <FormButton :disabled="!editable" @click="model.selectWatermarks([])">
@@ -391,9 +389,7 @@ onBeforeUnmount(() => {
               ><FormNativeCheckbox
                 :model-value="snapshot.draft.washout"
                 @update:model-value="patch({ washout: $event })"
-              /><span
-                >{{ t('watermark.washout') }}<small>{{ t('watermark.washoutHint') }}</small></span
-              ></label
+              /><span>{{ t('watermark.washout') }}<small>{{ t('watermark.washoutHint') }}</small></span></label
             >
           </template>
 

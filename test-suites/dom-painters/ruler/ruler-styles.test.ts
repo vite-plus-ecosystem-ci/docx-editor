@@ -2,7 +2,10 @@ import '../setup-dom.ts';
 import { describe, it, expect, beforeEach, afterEach } from 'bun:test';
 const createTestDocument = (): Document => document.implementation.createHTMLDocument('painter-test');
 
-import { ensureRulerStyles, _resetRulerStylesInjection } from '../../../packages/layout-engine/painters/dom/src/ruler/ruler-styles.js';
+import {
+  ensureRulerStyles,
+  _resetRulerStylesInjection,
+} from '../../../packages/layout-engine/painters/dom/src/ruler/ruler-styles.js';
 
 describe('ensureRulerStyles', () => {
   let doc: Document;
@@ -44,7 +47,9 @@ describe('ensureRulerStyles', () => {
     ensureRulerStyles(doc);
 
     const styleElement = doc.querySelector('style[data-superdoc-ruler-styles]');
-    expect(styleElement?.textContent).toBe(await Bun.file(new URL('__snapshots__/ruler-styles/stylesheet.txt', import.meta.url)).text());
+    expect(styleElement?.textContent).toBe(
+      await Bun.file(new URL('__snapshots__/ruler-styles/stylesheet.txt', import.meta.url)).text(),
+    );
   });
 
   it('appends style element to document head', () => {

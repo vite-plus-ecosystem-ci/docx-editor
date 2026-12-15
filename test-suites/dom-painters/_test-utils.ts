@@ -1,5 +1,9 @@
 import { createDomPainter } from '../../packages/layout-engine/painters/dom/src/index.js';
-import type { DomPainterHandle, DomPainterOptions, PaintSnapshot } from '../../packages/layout-engine/painters/dom/src/index.js';
+import type {
+  DomPainterHandle,
+  DomPainterOptions,
+  PaintSnapshot,
+} from '../../packages/layout-engine/painters/dom/src/index.js';
 import type { PageDecorationProvider } from '../../packages/layout-engine/painters/dom/src/renderer.js';
 import { resolveLayout } from '@superdoc/layout-resolved';
 import type { FlowBlock, Fragment, Layout, Measure, ResolvedLayout, ResolvedPaintItem } from '@superdoc/contracts';

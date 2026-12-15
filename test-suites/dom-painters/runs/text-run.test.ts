@@ -5,7 +5,11 @@ import type { FragmentRenderContext } from '../../../packages/layout-engine/pain
 import type { DerivedRunTextPlane } from '../../../packages/layout-engine/painters/dom/src/derived-run-text-plane.js';
 import type { RunRenderContext } from '../../../packages/layout-engine/painters/dom/src/runs/types.js';
 import { textRunMergeSignature } from '../../../packages/layout-engine/painters/dom/src/runs/hash.js';
-import { applyRunStyles, renderTextRun, resolveRunText } from '../../../packages/layout-engine/painters/dom/src/runs/text-run.js';
+import {
+  applyRunStyles,
+  renderTextRun,
+  resolveRunText,
+} from '../../../packages/layout-engine/painters/dom/src/runs/text-run.js';
 
 const makeRunRenderContext = (overrides: Partial<RunRenderContext> = {}): RunRenderContext =>
   ({

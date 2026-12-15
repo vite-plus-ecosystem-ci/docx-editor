@@ -1,7 +1,12 @@
 import './setup-dom.ts';
 import { describe, expect, expectTypeOf, it } from 'bun:test';
 import type { ResolvedLayout, ResolvedPaintItem } from '@superdoc/contracts';
-import { createDomPainter, type DomPainterHandle, type DomPainterInput, type PageDecorationPayload } from '../../packages/layout-engine/painters/dom/src/index.js';
+import {
+  createDomPainter,
+  type DomPainterHandle,
+  type DomPainterInput,
+  type PageDecorationPayload,
+} from '../../packages/layout-engine/painters/dom/src/index.js';
 
 type Equal<A, B> = (<T>() => T extends A ? 1 : 2) extends <T>() => T extends B ? 1 : 2 ? true : false;
 type AssertTrue<T extends true> = T;

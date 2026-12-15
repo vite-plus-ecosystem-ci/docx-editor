@@ -1,5 +1,8 @@
 import { describe, expect, it } from 'bun:test';
-import { getParagraphInlineDirection, getTableVisualDirection } from '../../packages/layout-engine/contracts/src/direction-context.js';
+import {
+  getParagraphInlineDirection,
+  getTableVisualDirection,
+} from '../../packages/layout-engine/contracts/src/direction-context.js';
 
 describe('getParagraphInlineDirection', () => {
   it('returns undefined for null/undefined attrs', () => {

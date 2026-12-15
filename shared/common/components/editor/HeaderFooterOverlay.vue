@@ -136,8 +136,7 @@ const uiLang = computed(() => v2UiLang(props.i18n));
           :title="t.string('optionsTitle')"
           @pointerdown.stop.prevent="emit('toggle-options')"
         >
-          <span>{{ t.string('options') }}</span
-          >{{ OPTIONS_MARKER }}
+          <span>{{ t.string('options') }}</span>{{ OPTIONS_MARKER }}
         </FormButton>
         <FormButton
           variant="icon"

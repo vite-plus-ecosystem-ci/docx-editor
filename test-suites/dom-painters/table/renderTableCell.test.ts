@@ -1,6 +1,9 @@
 import '../setup-dom.ts';
 import { describe, it, expect, beforeEach } from 'bun:test';
-import { renderTableCell, getCellSegmentCount } from '../../../packages/layout-engine/painters/dom/src/table/renderTableCell.js';
+import {
+  renderTableCell,
+  getCellSegmentCount,
+} from '../../../packages/layout-engine/painters/dom/src/table/renderTableCell.js';
 import { getCellLines } from '@superdoc/layout-engine';
 import type {
   ParagraphBlock,

@@ -1,5 +1,8 @@
 import { describe, expect, it } from 'bun:test';
-import { OOXML_PCT_DIVISOR, resolveTableWidthAttr } from '../../../../packages/layout-engine/contracts/src/engines/tables.js';
+import {
+  OOXML_PCT_DIVISOR,
+  resolveTableWidthAttr,
+} from '../../../../packages/layout-engine/contracts/src/engines/tables.js';
 
 describe('OOXML_PCT_DIVISOR', () => {
   it('equals 5000 (1/50th of a percent)', () => {

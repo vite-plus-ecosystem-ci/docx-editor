@@ -1,6 +1,10 @@
 import { describe, expect, it } from 'bun:test';
 
-import { collectSectionBoundaryFillerBlockIds, doesFlowBlockProduceLayoutFragment, type FlowBlock } from '../../packages/layout-engine/contracts/src/index.js';
+import {
+  collectSectionBoundaryFillerBlockIds,
+  doesFlowBlockProduceLayoutFragment,
+  type FlowBlock,
+} from '../../packages/layout-engine/contracts/src/index.js';
 
 describe('section-boundary layout eligibility', () => {
   it('collapses every empty paragraph in a forcing sectPr filler run', () => {

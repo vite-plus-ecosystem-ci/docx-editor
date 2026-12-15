@@ -13,7 +13,13 @@ import {
   stampTrackedChangeSemanticColors,
   structuralSemanticColorKey,
 } from '../../packages/layout-engine/contracts/src/semantic-colors.js';
-import type { FlowBlock, ParagraphBlock, TableBlock, TextRun, TrackedChangeSemanticColorKey } from '../../packages/layout-engine/contracts/src/index.js';
+import type {
+  FlowBlock,
+  ParagraphBlock,
+  TableBlock,
+  TextRun,
+  TrackedChangeSemanticColorKey,
+} from '../../packages/layout-engine/contracts/src/index.js';
 
 describe('semantic color defaults', () => {
   it('exposes JS-configurable defaults by key; table-structure categories are CSS-only', () => {

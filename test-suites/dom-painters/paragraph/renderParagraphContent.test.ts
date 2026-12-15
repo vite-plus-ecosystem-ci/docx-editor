@@ -243,7 +243,9 @@ describe('renderParagraphContent', () => {
     });
 
     expect(frameEl.classList.contains('track-insert-dec')).toBe(false);
-    expect(describeElement(frameEl)).toBe(await Bun.file(new URL(`${RECORDINGS}/paragraph-mark-insertion.txt`, import.meta.url)).text());
+    expect(describeElement(frameEl)).toBe(
+      await Bun.file(new URL(`${RECORDINGS}/paragraph-mark-insertion.txt`, import.meta.url)).text(),
+    );
   });
 
   it('decorates paragraph-mark deletions on the mark glyph without striking paragraph text', async () => {
@@ -296,7 +298,9 @@ describe('renderParagraphContent', () => {
     });
 
     expect(frameEl.style.textDecorationLine).toBe('');
-    expect(describeElement(frameEl)).toBe(await Bun.file(new URL(`${RECORDINGS}/paragraph-mark-deletion.txt`, import.meta.url)).text());
+    expect(describeElement(frameEl)).toBe(
+      await Bun.file(new URL(`${RECORDINGS}/paragraph-mark-deletion.txt`, import.meta.url)).text(),
+    );
   });
 
   it('renders reviewable section-break tracked-change markers', async () => {
@@ -343,7 +347,9 @@ describe('renderParagraphContent', () => {
     });
 
     expect(frameEl.querySelector('.superdoc-section-break-review-marker')?.textContent).toBe('Section Break');
-    expect(describeElement(frameEl)).toBe(await Bun.file(new URL(`${RECORDINGS}/section-break-insertion.txt`, import.meta.url)).text());
+    expect(describeElement(frameEl)).toBe(
+      await Bun.file(new URL(`${RECORDINGS}/section-break-insertion.txt`, import.meta.url)).text(),
+    );
   });
 
   it('stamps paragraph-property tracked-change anchors without paragraph-mark semantics', async () => {
@@ -388,7 +394,9 @@ describe('renderParagraphContent', () => {
     });
 
     expect(frameEl.dataset.trackChangeStructural).toBeUndefined();
-    expect(describeElement(frameEl)).toBe(await Bun.file(new URL(`${RECORDINGS}/paragraph-property-formatting.txt`, import.meta.url)).text());
+    expect(describeElement(frameEl)).toBe(
+      await Bun.file(new URL(`${RECORDINGS}/paragraph-property-formatting.txt`, import.meta.url)).text(),
+    );
   });
 
   it('stamps paragraph-property anchors alongside paragraph-mark tracked changes', () => {

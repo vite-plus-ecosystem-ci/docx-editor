@@ -102,7 +102,9 @@ describe('ensureDocumentSurfaceStyles', () => {
     const styleEl = document.querySelector('[data-superdoc-document-surface-styles="true"]');
     const cssText = styleEl?.textContent ?? '';
 
-    expect(cssText).toBe(await Bun.file(new URL('./__snapshots__/styles/document-surface.txt', import.meta.url)).text());
+    expect(cssText).toBe(
+      await Bun.file(new URL('./__snapshots__/styles/document-surface.txt', import.meta.url)).text(),
+    );
 
     expect(cssText).not.toContain('!important');
   });

@@ -63,13 +63,12 @@ type MethodInvokeRequest<T extends OperationId> = OperationRegistry[T]['options'
     };
 
 type AttributedInvokeRequest<T extends OperationId> = T extends 'insert'
-  ?
-      | {
-          operationId: T;
-          input: PlainTextInsertInput;
-          options: TrackedInsertionMutationOptions & OperationCancellation;
-        }
-      | { operationId: T; input: InsertInput; options: TrackedRichContentMutationOptions & OperationCancellation }
+  ? | {
+        operationId: T;
+        input: PlainTextInsertInput;
+        options: TrackedInsertionMutationOptions & OperationCancellation;
+      }
+    | { operationId: T; input: InsertInput; options: TrackedRichContentMutationOptions & OperationCancellation }
   : T extends 'replace'
     ? {
         operationId: T;

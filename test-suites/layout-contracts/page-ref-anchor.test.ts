@@ -1,5 +1,11 @@
 import { describe, expect, it } from 'bun:test';
-import type { Layout, ListBlock, ParagraphBlock, TableBlock, TableMeasure } from '../../packages/layout-engine/contracts/src/index.js';
+import type {
+  Layout,
+  ListBlock,
+  ParagraphBlock,
+  TableBlock,
+  TableMeasure,
+} from '../../packages/layout-engine/contracts/src/index.js';
 import { buildPageRefAnchorMap } from '../../packages/layout-engine/contracts/src/page-ref-anchor.js';
 import { PARTIAL_ROW_RENDERS_TO_CELL_END } from '../../packages/layout-engine/contracts/src/partial-row.js';
 

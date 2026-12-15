@@ -1,5 +1,8 @@
 import { describe, expect, it } from 'bun:test';
-import { parseInsetClipPathForScale, formatInsetClipPathTransform } from '../../packages/layout-engine/contracts/src/clip-path-inset.js';
+import {
+  parseInsetClipPathForScale,
+  formatInsetClipPathTransform,
+} from '../../packages/layout-engine/contracts/src/clip-path-inset.js';
 
 describe('parseInsetClipPathForScale', () => {
   it('returns scale and translate for valid inset(top right bottom left)', () => {

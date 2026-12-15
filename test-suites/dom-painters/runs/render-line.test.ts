@@ -4,7 +4,10 @@ import type { Line, ParagraphAttrs, ParagraphBlock, Run, TextRun } from '@superd
 import { resolvePhysicalFamily } from '@superdoc/font-system';
 import { renderLine } from '../../../packages/layout-engine/painters/dom/src/runs/render-line.js';
 import type { RunRenderContext } from '../../../packages/layout-engine/painters/dom/src/runs/types.js';
-import { applyTrackedChangeDecorations, syncTrackedDeletionBand } from '../../../packages/layout-engine/painters/dom/src/runs/tracked-changes.js';
+import {
+  applyTrackedChangeDecorations,
+  syncTrackedDeletionBand,
+} from '../../../packages/layout-engine/painters/dom/src/runs/tracked-changes.js';
 
 describe('mixed-font tracked deletion bands', () => {
   const text = (value: string, overrides: Partial<TextRun> = {}): TextRun => ({

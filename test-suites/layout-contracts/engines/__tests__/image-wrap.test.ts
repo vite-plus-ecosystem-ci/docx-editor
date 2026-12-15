@@ -1,5 +1,8 @@
 import { describe, expect, it } from 'bun:test';
-import { computeWrapExclusion, scaleWrapPolygon } from '../../../../packages/layout-engine/contracts/src/engines/image-wrap.js';
+import {
+  computeWrapExclusion,
+  scaleWrapPolygon,
+} from '../../../../packages/layout-engine/contracts/src/engines/image-wrap.js';
 
 describe('engines-image-wrap scaleWrapPolygon', () => {
   it('scales OOXML polygon to image rect', () => {

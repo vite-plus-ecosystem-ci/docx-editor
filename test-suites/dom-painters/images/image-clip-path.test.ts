@@ -1,6 +1,9 @@
 import '../setup-dom.ts';
 import { describe, it, expect, beforeEach } from 'bun:test';
-import { resolveClipPath, applyImageClipPath } from '../../../packages/layout-engine/painters/dom/src/images/image-clip-path.js';
+import {
+  resolveClipPath,
+  applyImageClipPath,
+} from '../../../packages/layout-engine/painters/dom/src/images/image-clip-path.js';
 
 describe('resolveClipPath', () => {
   it('returns trimmed string for non-empty string value', () => {

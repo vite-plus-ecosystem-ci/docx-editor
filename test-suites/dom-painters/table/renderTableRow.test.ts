@@ -68,7 +68,9 @@ describe('renderTableRow', () => {
   };
 
   const expectPaintedRows = async (name: string, ...rows: string[]): Promise<void> => {
-    expect(rows.join('--- next row ---\n')).toBe(await Bun.file(new URL(`./__snapshots__/renderTableRow/${name}.txt`, import.meta.url)).text());
+    expect(rows.join('--- next row ---\n')).toBe(
+      await Bun.file(new URL(`./__snapshots__/renderTableRow/${name}.txt`, import.meta.url)).text(),
+    );
   };
 
   it('carries a diagonal-only cell border through row resolution into paint', async () => {

@@ -1,6 +1,15 @@
 import { describe, expect, it } from 'bun:test';
-import { composeAuthorColorResolver, fallbackAuthorColor, stampTrackedChangeColors } from '../../packages/layout-engine/contracts/src/author-colors.js';
-import type { FlowBlock, ParagraphBlock, TableBlock, TextRun } from '../../packages/layout-engine/contracts/src/index.js';
+import {
+  composeAuthorColorResolver,
+  fallbackAuthorColor,
+  stampTrackedChangeColors,
+} from '../../packages/layout-engine/contracts/src/author-colors.js';
+import type {
+  FlowBlock,
+  ParagraphBlock,
+  TableBlock,
+  TextRun,
+} from '../../packages/layout-engine/contracts/src/index.js';
 
 describe('composeAuthorColorResolver', () => {
   it('returns undefined when config is missing or disabled', () => {

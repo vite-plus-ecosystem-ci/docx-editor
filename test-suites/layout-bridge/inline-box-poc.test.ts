@@ -5,7 +5,10 @@ import { layoutDocument } from '@superdoc/layout-engine';
 import { measureBlock } from '@superdoc/measuring-dom';
 import { resolveCanvas } from '../../packages/layout-engine/measuring/dom/src/canvas-resolver.js';
 import { installNodeCanvasPolyfill } from '../../packages/layout-engine/measuring/dom/src/setup.js';
-import { findCharacterAtX, measureCharacterX } from '../../packages/layout-engine/layout-bridge/src/text-measurement.js';
+import {
+  findCharacterAtX,
+  measureCharacterX,
+} from '../../packages/layout-engine/layout-bridge/src/text-measurement.js';
 import { findLineIndexAtY } from '../../packages/layout-engine/layout-bridge/src/position-hit.js';
 import { renderLine } from '../../packages/layout-engine/painters/dom/src/runs/render-line.js';
 import type { RunRenderContext } from '../../packages/layout-engine/painters/dom/src/runs/types.js';

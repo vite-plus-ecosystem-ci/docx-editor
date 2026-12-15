@@ -1,7 +1,11 @@
 import '../setup-dom.ts';
 import { describe, expect, it, vi } from 'bun:test';
 
-import { applyTextEffects, resolveTextReflectionMask, resolveTextReflectionTransform } from '../../../packages/layout-engine/painters/dom/src/runs/text-effects.js';
+import {
+  applyTextEffects,
+  resolveTextReflectionMask,
+  resolveTextReflectionTransform,
+} from '../../../packages/layout-engine/painters/dom/src/runs/text-effects.js';
 
 describe('applyTextEffects', () => {
   it('paints solid fill, outline, and directional shadow independently', () => {

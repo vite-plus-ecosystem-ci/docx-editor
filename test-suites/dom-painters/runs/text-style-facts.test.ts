@@ -1,9 +1,15 @@
 import '../setup-dom.ts';
 import { describe, expect, it } from 'bun:test';
 import type { TextRun } from '@superdoc/contracts';
-import { resolveRunDecorationStyles, resolveRunTypographyStyles } from '../../../packages/layout-engine/painters/dom/src/runs/text-style-facts.js';
+import {
+  resolveRunDecorationStyles,
+  resolveRunTypographyStyles,
+} from '../../../packages/layout-engine/painters/dom/src/runs/text-style-facts.js';
 import { applyRunStyles } from '../../../packages/layout-engine/painters/dom/src/runs/text-run.js';
-import { applyTrackedChangeDecorations, resolveTrackedChangeDecorationFacts } from '../../../packages/layout-engine/painters/dom/src/runs/tracked-changes.js';
+import {
+  applyTrackedChangeDecorations,
+  resolveTrackedChangeDecorationFacts,
+} from '../../../packages/layout-engine/painters/dom/src/runs/tracked-changes.js';
 
 describe('worker-safe paint decisions retain existing DOM contracts', () => {
   it('preserves physical face, synthesis, explicit spacing and vertical positioning', () => {

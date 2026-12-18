@@ -14,7 +14,7 @@ interface TestApi {
 }
 
 const require = createRequire(import.meta.url);
-const { describe, it }: TestApi = process.env.VITEST ? await import('vitest') : require('node:test');
+const { describe, it }: TestApi = process.env.VITEST ? await import('vite-plus/test') : require('node:test');
 const packageRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const vueTsc = require.resolve('vue-tsc/bin/vue-tsc.js', { paths: [packageRoot] });
 

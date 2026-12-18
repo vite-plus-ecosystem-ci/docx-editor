@@ -11,7 +11,7 @@ interface TestApi {
   describe(name: string, body: () => void): unknown;
   it(name: string, body: () => void): unknown;
 }
-const { describe, it }: TestApi = process.env.VITEST ? await import('vitest') : require('node:test');
+const { describe, it }: TestApi = process.env.VITEST ? await import('vite-plus/test') : require('node:test');
 const packageRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 
 describe('TypeScript runner', () => {

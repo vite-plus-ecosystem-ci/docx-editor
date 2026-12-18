@@ -1,4 +1,4 @@
-import type { CreateRule, ESTree, Scope, Variable } from '@oxlint/plugins';
+import type { CreateRule, ESTree, Scope, Variable } from 'vite-plus/lint/plugins';
 
 export const SOURCE_TEXT_MESSAGE =
   "Don't assert that source code contains text. Test what the code does. To ban a pattern, use not.toContain or not.toMatch, or a lint rule.";

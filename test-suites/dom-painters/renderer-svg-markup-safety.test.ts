@@ -2,7 +2,6 @@ import './setup-dom.ts';
 import { afterEach, beforeEach, describe, expect, it, vi, mock } from 'bun:test';
 import type { DrawingGeometry, FlowBlock, Layout, Measure } from '@superdoc/contracts';
 
-
 const presetMarkup = { override: null as string | null };
 import * as actual from '@superdoc/preset-geometry';
 import { createTestPainter } from './_test-utils.js';
@@ -15,8 +14,6 @@ mock.module('@superdoc/preset-geometry', () => {
       presetMarkup.override ?? originalGetPresetShapeSvg(options),
   };
 });
-
-
 
 const HOSTILE_PAINT =
   '#FF0000"/><foreignObject><div xmlns="http://www.w3.org/1999/xhtml">x</div></foreignObject><path d="M0 0';

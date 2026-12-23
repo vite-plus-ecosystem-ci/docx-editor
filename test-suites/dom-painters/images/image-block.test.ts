@@ -1,9 +1,15 @@
 import '../setup-dom.ts';
 import { describe, expect, it } from 'bun:test';
 import type { DrawingBlock, ImageBlock, ShapeGroupImageChild } from '@superdoc/contracts';
-import { createDrawingImageElement, createShapeGroupImageElement } from '../../../packages/layout-engine/painters/dom/src/images/drawing-image.js';
+import {
+  createDrawingImageElement,
+  createShapeGroupImageElement,
+} from '../../../packages/layout-engine/painters/dom/src/images/drawing-image.js';
 import { buildImageHyperlinkAnchor } from '../../../packages/layout-engine/painters/dom/src/images/hyperlink.js';
-import { createBlockImageContent, resolveBlockImageClipPath } from '../../../packages/layout-engine/painters/dom/src/images/image-block.js';
+import {
+  createBlockImageContent,
+  resolveBlockImageClipPath,
+} from '../../../packages/layout-engine/painters/dom/src/images/image-block.js';
 
 describe('resolveBlockImageClipPath', () => {
   it('prefers a top-level clipPath over attrs.clipPath', () => {

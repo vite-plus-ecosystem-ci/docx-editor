@@ -1,7 +1,10 @@
 import '../setup-dom.ts';
 import { describe, expect, it } from 'bun:test';
 import type { ParagraphBlock, TabRun, TextRun, TrackedChangeMeta } from '@superdoc/contracts';
-import { deriveParagraphBlockVersion, hashParagraphBlockForTableVersion } from '../../../packages/layout-engine/painters/dom/src/paragraph/block-version.js';
+import {
+  deriveParagraphBlockVersion,
+  hashParagraphBlockForTableVersion,
+} from '../../../packages/layout-engine/painters/dom/src/paragraph/block-version.js';
 
 const makeParagraph = (color: string, trackedChange: Partial<TrackedChangeMeta> = {}): ParagraphBlock => ({
   kind: 'paragraph',

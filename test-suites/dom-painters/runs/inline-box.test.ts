@@ -1,7 +1,10 @@
 import '../setup-dom.ts';
 import { describe, expect, it } from 'bun:test';
 import type { Line, LineInlineBox, ParagraphBlock } from '@superdoc/contracts';
-import { paintInlineBoxes, splitInlineBoxRuns } from '../../../packages/layout-engine/painters/dom/src/runs/inline-box.js';
+import {
+  paintInlineBoxes,
+  splitInlineBoxRuns,
+} from '../../../packages/layout-engine/painters/dom/src/runs/inline-box.js';
 
 const makeBox = (overrides: Partial<LineInlineBox> = {}): LineInlineBox => ({
   id: 'provider:box-1',

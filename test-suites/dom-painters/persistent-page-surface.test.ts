@@ -15,7 +15,10 @@ import { resolveLayout } from '@superdoc/layout-resolved';
 import { createDomPainter } from '../../packages/layout-engine/painters/dom/src/index.js';
 import { DomPainter } from '../../packages/layout-engine/painters/dom/src/renderer.js';
 import type { DerivedRunTextPlane } from '../../packages/layout-engine/painters/dom/src/derived-run-text-plane.js';
-import type { DomPainterPersistentPageInput, DomPainterPersistentScaffold } from '../../packages/layout-engine/painters/dom/src/persistent-page-surface.js';
+import type {
+  DomPainterPersistentPageInput,
+  DomPainterPersistentScaffold,
+} from '../../packages/layout-engine/painters/dom/src/persistent-page-surface.js';
 
 const GAP_PX = 24;
 

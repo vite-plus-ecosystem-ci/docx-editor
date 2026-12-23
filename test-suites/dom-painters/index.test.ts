@@ -1,12 +1,21 @@
 import './setup-dom.ts';
 import { describe, expect, it, beforeEach, afterEach, vi } from 'bun:test';
-import { createDomPainter, sanitizeUrl, linkMetrics, applyRunDataAttributes } from '../../packages/layout-engine/painters/dom/src/index.js';
+import {
+  createDomPainter,
+  sanitizeUrl,
+  linkMetrics,
+  applyRunDataAttributes,
+} from '../../packages/layout-engine/painters/dom/src/index.js';
 import { paintResolvedLayoutPersistent } from './_test-utils.js';
 import { DomPainter } from '../../packages/layout-engine/painters/dom/src/renderer.js';
 import { DOM_CLASS_NAMES } from '../../packages/layout-engine/painters/dom/src/constants.js';
 import { resolveLayout } from '@superdoc/layout-resolved';
 import { layoutHeaderFooter } from '@superdoc/layout-engine';
-import type { DomPainterOptions, DomPainterInput, PaintSnapshot } from '../../packages/layout-engine/painters/dom/src/index.js';
+import type {
+  DomPainterOptions,
+  DomPainterInput,
+  PaintSnapshot,
+} from '../../packages/layout-engine/painters/dom/src/index.js';
 import { describeElement } from './test-utils/describe-element.js';
 import type {
   FlowBlock,
@@ -776,7 +785,9 @@ describe('DomPainter', () => {
     const lineEl = mount.querySelector('.superdoc-line') as HTMLElement;
 
     expect(lineEl.querySelectorAll('.superdoc-underline-overlay')).toHaveLength(1);
-    expect(describeElement(lineEl)).toBe(await Bun.file(new URL(`${RECORDINGS}/underlined-default-tabs-line.txt`, import.meta.url)).text());
+    expect(describeElement(lineEl)).toBe(
+      await Bun.file(new URL(`${RECORDINGS}/underlined-default-tabs-line.txt`, import.meta.url)).text(),
+    );
   });
 
   it('keeps native underlines (no overlay) on RTL tab lines', () => {
@@ -972,7 +983,9 @@ describe('DomPainter', () => {
     const lineEl = mount.querySelector('.superdoc-line') as HTMLElement;
 
     expect(lineEl.querySelectorAll('.superdoc-underline-overlay')).toHaveLength(1);
-    expect(describeElement(lineEl)).toBe(await Bun.file(new URL(`${RECORDINGS}/underlined-positioned-tabs-line.txt`, import.meta.url)).text());
+    expect(describeElement(lineEl)).toBe(
+      await Bun.file(new URL(`${RECORDINGS}/underlined-positioned-tabs-line.txt`, import.meta.url)).text(),
+    );
   });
 
   it('uses first-line hanging width when justifying default-tab positioned segments', () => {
@@ -4692,7 +4705,9 @@ describe('DomPainter', () => {
     const lineEl = mount.querySelector('.superdoc-line') as HTMLElement;
 
     expect(lineEl.querySelector('.superdoc-paragraph-marker')).toBeTruthy();
-    expect(describeElement(lineEl)).toBe(await Bun.file(new URL(`${RECORDINGS}/inline-justify-list-first-line.txt`, import.meta.url)).text());
+    expect(describeElement(lineEl)).toBe(
+      await Bun.file(new URL(`${RECORDINGS}/inline-justify-list-first-line.txt`, import.meta.url)).text(),
+    );
   });
 
   it('rebuilds fragment DOM nodes when layout geometry changes to keep line epochs in sync', () => {

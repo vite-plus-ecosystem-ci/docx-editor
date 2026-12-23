@@ -1,6 +1,9 @@
 import '../setup-dom.ts';
 import { describe, it, expect } from 'bun:test';
-import { buildImagePmSelector, buildInlineImagePmSelector } from '../../../packages/layout-engine/painters/dom/src/images/image-selectors.js';
+import {
+  buildImagePmSelector,
+  buildInlineImagePmSelector,
+} from '../../../packages/layout-engine/painters/dom/src/images/image-selectors.js';
 
 describe('buildImagePmSelector', () => {
   it('returns a compound selector covering all three image class types', () => {

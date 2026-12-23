@@ -2,7 +2,11 @@ import './setup-dom.ts';
 import { describe, it, expect, beforeEach } from 'bun:test';
 const createTestDocument = (): Document => document.implementation.createHTMLDocument('painter-test');
 
-import { createChartElement, createChartPlaceholder, formatTickValue } from '../../packages/layout-engine/painters/dom/src/chart-renderer.js';
+import {
+  createChartElement,
+  createChartPlaceholder,
+  formatTickValue,
+} from '../../packages/layout-engine/painters/dom/src/chart-renderer.js';
 import type { ChartModel, DrawingGeometry } from '@superdoc/contracts';
 
 let doc: Document;

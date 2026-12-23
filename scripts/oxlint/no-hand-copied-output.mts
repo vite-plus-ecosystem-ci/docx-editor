@@ -1,4 +1,4 @@
-import type { CreateRule, ESTree, Scope, Variable } from '@oxlint/plugins';
+import type { CreateRule, ESTree, Scope, Variable } from 'vite-plus/lint/plugins';
 
 export const COPIED_LINES = 4;
 export const COPIED_MESSAGE =
